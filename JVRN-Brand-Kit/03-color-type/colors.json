@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "raspberry": "#CF245F",
+    "berry": "#B91D58",
+    "pink": "#F34076",
+    "coral": "#FF865F",
+    "blush": "#FFF1F0",
+    "obsidian": "#19171B",
+    "white": "#FFFFFF",
+    "cloud": "#FAF9FB",
+    "graphite": "#68626C",
+    "hairline": "#E2DFE5"
+  },
+  "gradient": {
+    "angle": "120deg",
+    "stops": [
+      "#B91D58",
+      "#F34076",
+      "#FF865F"
+    ]
+  }
+}

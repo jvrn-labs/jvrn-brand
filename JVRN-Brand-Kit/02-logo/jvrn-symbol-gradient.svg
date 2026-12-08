@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="132" viewBox="0 -8 132 132" fill="none" role="img" aria-label="JVRN Labs symbol">
+  <title>JVRN Labs — symbol / gradient</title>
+  <defs>
+    <linearGradient id="brand-gradient" gradientUnits="userSpaceOnUse" x1="16" y1="8" x2="126" y2="108">
+      <stop offset="0%" stop-color="#B91D58" />
+      <stop offset="50%" stop-color="#F34076" />
+      <stop offset="100%" stop-color="#FF865F" />
+    </linearGradient>
+  </defs>
+  <path d="M64 56H16V44H52V8H64V56Z" fill="url(#brand-gradient)" />
+  <path d="M116 72H80V108H68V60H116V72Z" fill="url(#brand-gradient)" />
+  <rect x="118" y="74" width="8" height="8" fill="url(#brand-gradient)" />
+</svg>

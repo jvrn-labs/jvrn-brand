@@ -1,0 +1,13 @@
+:root {
+  --jvrn-raspberry: #CF245F;
+  --jvrn-berry: #B91D58;
+  --jvrn-pink: #F34076;
+  --jvrn-coral: #FF865F;
+  --jvrn-blush: #FFF1F0;
+  --jvrn-obsidian: #19171B;
+  --jvrn-white: #FFFFFF;
+  --jvrn-cloud: #FAF9FB;
+  --jvrn-graphite: #68626C;
+  --jvrn-hairline: #E2DFE5;
+  --jvrn-gradient: linear-gradient(120deg, #B91D58 0%, #F34076 50%, #FF865F 100%);
+}
